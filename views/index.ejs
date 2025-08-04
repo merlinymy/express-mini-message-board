@@ -1,0 +1,9 @@
+<%messages.forEach((message,idx) => {%>
+<div class="message-wrapper">
+  <p class="username"><%=message.user%></p>
+  <p class="text"><%=message.text%></p>
+  <p class="date"><%=message.added%></p>
+  <button><a href="/message/detail/<%=idx%>">Detail</a></button>
+</div>
+<%})%>
+<button><a href="/message/new">Add A new Message</a></button>
